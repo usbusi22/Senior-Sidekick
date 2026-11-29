@@ -49,13 +49,13 @@ Each of the three read-aloud warning systems (Weather, Battery, and Health App) 
 
 Enabled by default for Battery and Health App reminders, and optional for severe Weather warnings so overnight storms can still wake the user if desired.
 
-During Sleep Mode, voice reminders remain silent while color-coded visual flashing continues quietly. (Note: Because web-based prototypes cannot read Android's system Bedtime / Do Not Disturb schedule directly, future native ports can optionally mirror system Bedtime Mode.)
+During app-customizable Sleep Modes, voice reminders remain silent while color-coded visual flashing continues quietly. (Note: Because web-based prototypes cannot read Android's system Bedtime / Do Not Disturb schedule directly, future native ports can optionally mirror system Bedtime Mode.)
 
-Hidden Caregiver Setup & Auto-Return Timer
+Hidden Caregiver Setup & App-Customizable Auto-Return Timers
 
 Hidden Access: Press and hold the top clock for 3 seconds to open Caregiver Setup, keeping settings completely out of reach during everyday use.
 
-Auto-Return Home Timer: Uses Android Accessibility permissions to detect idle time inside opened apps and automatically return the phone to Senior Sidekick after a caregiver-configured timeout (e.g., 1–2 minutes) without force-closing background apps, configurable for all launchers except SOS (which does not have a return to home idle timeout.)
+Auto-Return Home Timers: Uses Android Accessibility permissions to detect idle time inside launched opened apps and automatically return the phone to Senior Sidekick after caregiver-configured idle timeout settings (in minutes) without force-closing background apps, configurable for all launchers except SOS (which does not have a return to home idle timeout.)
 
 Pause Timer: Built-in pause toggle inside Caregiver Setup → Controls so caregivers can install updates or adjust Android settings without being pulled back to the home screen.
 
@@ -67,7 +67,7 @@ Because my primary focus is elsewhere, I am releasing the code and interface des
 
 Disclaimer
 
-Senior Sidekick is an assistive usability launcher, not a certified medical device or standalone emergency response system. Caregivers should verify that carrier Wireless Emergency Alerts remain enabled in Android Safety settings and ensure a reliable backup method is available for urgent calls.
+Senior Sidekick is an assistive usability launcher, not a certified medical device or standalone emergency response system, and is not liable for launched malfunctioning health apps. Caregivers should verify that carrier Wireless Emergency Alerts remain enabled in Android Safety settings and ensure a reliable backup method is available for urgent calls.
 
 License
 
