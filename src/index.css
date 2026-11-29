@@ -1,0 +1,134 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+@custom-variant hc (&:where(.high-contrast, .high-contrast *));
+
+@layer base {
+  :root {
+    font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  }
+
+  .font-mono-tabular {
+    font-family: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+    font-variant-numeric: tabular-nums;
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+
+  /* High-visibility keyboard & touch focus rings for accessibility */
+  button:focus-visible,
+  input:focus-visible,
+  textarea:focus-visible,
+  select:focus-visible {
+    outline: 3px solid #1d4ed8;
+    outline-offset: 2px;
+  }
+
+  .dark button:focus-visible,
+  .dark input:focus-visible,
+  .dark textarea:focus-visible,
+  .dark select:focus-visible {
+    outline-color: #60a5fa;
+  }
+
+  .high-contrast button:focus-visible,
+  .high-contrast input:focus-visible,
+  .high-contrast textarea:focus-visible,
+  .high-contrast select:focus-visible {
+    outline: 4px solid #facc15;
+    outline-offset: 2px;
+  }
+}
+
+/* Calm, slow, eye-safe pulsing backgrounds for weather alerts and warnings */
+@keyframes weather-alert-pulse {
+  0%,
+  100% {
+    background-color: #fef3c7;
+  }
+  50% {
+    background-color: #fcd34d;
+  }
+}
+
+@keyframes weather-alert-pulse-dark {
+  0%,
+  100% {
+    background-color: #451a03;
+  }
+  50% {
+    background-color: #78350f;
+  }
+}
+
+@keyframes weather-alert-pulse-hc {
+  0%,
+  100% {
+    background-color: #facc15;
+  }
+  50% {
+    background-color: #fef08a;
+  }
+}
+
+@keyframes weather-warning-pulse {
+  0%,
+  100% {
+    background-color: #b91c1c;
+  }
+  50% {
+    background-color: #dc2626;
+  }
+}
+
+@keyframes weather-warning-pulse-hc {
+  0%,
+  100% {
+    background-color: #dc2626;
+  }
+  50% {
+    background-color: #ff5c5c;
+  }
+}
+
+.weather-bar-alert,
+.battery-box-alert,
+.health-box-alert {
+  animation: weather-alert-pulse 2.2s ease-in-out infinite;
+}
+
+.dark .weather-bar-alert,
+.dark .battery-box-alert,
+.dark .health-box-alert {
+  animation: weather-alert-pulse-dark 2.2s ease-in-out infinite;
+}
+
+.high-contrast .weather-bar-alert,
+.high-contrast .battery-box-alert,
+.high-contrast .health-box-alert {
+  animation: weather-alert-pulse-hc 2.2s ease-in-out infinite;
+}
+
+.weather-bar-warning,
+.battery-box-warning,
+.health-box-warning {
+  animation: weather-warning-pulse 1.8s ease-in-out infinite;
+}
+
+.high-contrast .weather-bar-warning,
+.high-contrast .battery-box-warning,
+.high-contrast .health-box-warning {
+  animation: weather-warning-pulse-hc 1.8s ease-in-out infinite;
+}
+
+/* Smooth reduced-motion support */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

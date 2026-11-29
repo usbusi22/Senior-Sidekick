@@ -1,0 +1,10 @@
+{
+  "name": "Sidekick Home",
+  "description": "A calm, memory-friendly mobile home screen with 5 essential tools and automatic return-to-home protection.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
