@@ -1,6 +1,6 @@
 Senior Sidekick — Memory-Support Non-native Android Home Screen Launcher
 
-Vibe Coded source code using Google Gemini 
+Vibe coded source code using Google Gemini 
 Studio w/Neon 
 
 A calm, high-contrast, single-screen Android home launcher designed for older adults and individuals experiencing short-term memory loss. Senior Sidekick eliminates hidden pages, swipe confusion, and accidental icon rearrangement—keeping daily communication, AI voice help, routine health check-ins, and emergency access predictable and stress-free.
